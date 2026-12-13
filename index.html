@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Opening Manual...</title>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const file = params.get("file");
+    if (file) {
+      window.location.href = "shortcuts://run-shortcut?name=OpenManual&input=text&text=" + encodeURIComponent(file);
+    }
+  </script>
+</head>
+<body><p>Opening file in Shortcuts...</p></body>
+</html>
